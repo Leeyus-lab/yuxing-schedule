@@ -1,0 +1,30 @@
+# 安装包走 Releases 上传，不进 Git 仓库
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# 签名文件 / 密码 / 本机配置，绝对不能上传
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+local.properties
+keystore.properties
+
+# 服务器数据与脚本（公共日程管理后台不公开）
+data.json
+server.py
+
+# 构建产物与本机缓存
+build/
+out/
+.gradle/
+.idea/
+*.iml
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
